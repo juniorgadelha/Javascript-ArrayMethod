@@ -1,0 +1,427 @@
+filter com objetos
+const produtos = [
+  { nome: "Notebook", preco: 3000 },
+  { nome: "Mouse", preco: 50 },
+  { nome: "Teclado", preco: 150 }
+];
+
+Retorne apenas os produtos com preço maior que 100.
+
+
+find com objetos
+const usuarios = [
+  { id: 1, nome: "Ana" },
+  { id: 2, nome: "Carlos" },
+  { id: 3, nome: "João" }
+];
+
+👉 Encontre o usuário com id = 2.
+
+
+filter com múltiplas condições
+const usuarios = [
+  { nome: "Ana", idade: 20, ativo: true },
+  { nome: "Carlos", idade: 17, ativo: true },
+  { nome: "João", idade: 25, ativo: false }
+];
+
+👉 Retorne apenas usuários maiores de 18 e ativos
+
+const produtos = [
+  { nome: "Notebook", preco: 3000 },
+  { nome: "Mouse", preco: 50 }
+];
+
+👉 Crie um novo array com:
+
+{ nome: "Notebook",  preco: 3000, precoFormatado: "R$ 3000" }
+
+
+const usuarios = [
+  { id: 1, nome: "Ana" },
+  { id: 2, nome: "Carlos" },
+  { id: 3, nome: "João" }
+];
+
+👉 Encontre o usuário com nome "João"
+
+const carrinho = [
+  { produto: "Camisa", preco: 50 }
+];
+
+👉 Adicione mais 2 produtos ao carrinho
+
+
+const produtos = [
+  { nome: "Notebook", preco: 3000 },
+  { nome: "Mouse", preco: 50 }
+];
+
+👉 Aplique 10% de desconto em todos os produtos
+
+const usuarios = [
+  { nome: "Ana", email: "ana@email.com" },
+  { nome: "Carlos", email: "carlos@email.com" }
+];
+
+const pedidos = [
+  { id: 1, total: 100, pago: true },
+  { id: 2, total: 200, pago: false },
+  { id: 3, total: 150, pago: true }
+];
+
+👉 Retorne um array somente com os totais dos pedidos pagos
+
+
+👉 Verifique se existe um usuário com email "teste@email.com"
+
+const usuarios = [
+  { nome: "Ana", idade: 20 }
+];
+
+👉 Se não existir ninguém com nome "Carlos", adicione ele no array
+
+const pedidos = [
+  { id: 1, cliente: "Ana", entregue: true },
+  { id: 2, cliente: "Carlos", entregue: false },
+  { id: 3, cliente: "Ana", entregue: false }
+];
+
+👉
+
+Filtre pedidos da "Ana"
+Encontre o primeiro que não foi entregue
+
+const usuarios = [
+  { nome: "Ana", idade: 20, compras: [100, 200] },
+  { nome: "Carlos", idade: 30, compras: [50] },
+  { nome: "João", idade: 25, compras: [] }
+];
+
+👉
+
+Retorne usuários que já fizeram compras
+Crie um array com o total gasto por cada usuário
+Encontre quem mais gastou
+
+const produtos = [
+  { id: 1, nome: "Notebook", preco: 3000 },
+  { id: 2, nome: "Mouse", preco: 50 },
+  { id: 3, nome: "Teclado", preco: 150 },
+  { id: 4, nome: "Monitor", preco: 900 },
+];
+
+const alunos = [
+  { nome: "Lucas", nota: 7 },
+  { nome: "Carla", nota: 9 },
+  { nome: "Pedro", nota: 4 },
+  { nome: "Ana", nota: 8 },
+];
+
+const usuarios = [
+  { id: 1, nome: "Ana", idade: 20, ativo: true },
+  { id: 2, nome: "Carlos", idade: 17, ativo: true },
+  { id: 3, nome: "João", idade: 25, ativo: false },
+  { id: 4, nome: "Marina", idade: 30, ativo: true },
+];
+
+const pedidos = [
+  { id: 1, cliente: "Ana", total: 100, pago: true },
+  { id: 2, cliente: "Carlos", total: 250, pago: false },
+  { id: 3, cliente: "Ana", total: 400, pago: true },
+];
+
+// ------------------------------------------------------------
+// MAP
+// ------------------------------------------------------------
+
+// 1. Crie um array apenas com os nomes dos produtos.
+//    Esperado: ["Notebook", "Mouse", "Teclado", "Monitor"]
+
+
+// 2. Crie um array com o preço de cada produto com 10% de desconto.
+
+
+// 3. Crie um array de strings no formato "Lucas: 7" para cada aluno.
+
+
+// 4. Crie um array de objetos { nome, maiorDeIdade }, onde maiorDeIdade
+//    é true se a idade for >= 18.
+
+
+// ------------------------------------------------------------
+// FILTER
+// ------------------------------------------------------------
+
+// 5. Retorne os produtos com preço maior que 100.
+
+
+// 6. Retorne os alunos com nota maior ou igual a 7.
+
+
+// 7. Retorne os usuários ativos.
+
+
+// 8. Retorne os pedidos pagos da cliente "Ana".
+
+
+// ------------------------------------------------------------
+// FIND
+// ------------------------------------------------------------
+
+// 9. Encontre o produto com id 3.
+
+
+// 10. Encontre o aluno chamado "Carla".
+
+
+// 11. Encontre o primeiro usuário inativo.
+
+
+// 12. Encontre o primeiro pedido não pago.
+
+
+// ------------------------------------------------------------
+// PUSH
+// ------------------------------------------------------------
+
+// 13. Adicione um novo produto { id: 5, nome: "Cabo", preco: 20 }
+//     e exiba o array.
+
+
+// 14. Adicione o aluno { nome: "Rafael", nota: 6 } e exiba
+//     quantos alunos existem agora (use .length).
+
+
+// 15. Adicione dois usuários de uma vez em um único push.
+
+
+// 16. Crie um array vazio "nomesAtivos" e, usando map, faça push do nome
+//     de cada usuário ativo dentro do callback.
+//     (Não use filter neste exercício.)
+
+
+// ------------------------------------------------------------
+// COMBINANDO
+// ------------------------------------------------------------
+
+// 17. (filter + map) Retorne só os nomes dos usuários maiores de 18.
+
+
+// 18. (filter + map) Retorne os totais dos pedidos pagos.
+
+
+// 19. (find + push) Procure o produto com id 2. Se não existir,
+//     adicione { id: 2, nome: "Mouse", preco: 50 }. Teste também com id 9.
+
+
+// 20. (map + filter) Crie um array com o preço de cada produto com 20%
+//     de desconto e depois deixe só os valores menores que 200.
+
+
+// ============================================================
+// EXERCÍCIOS (MÉDIO → DIFÍCIL): apenas map, filter, find e push
+// Rode com: node exercicios-array-methods-dificil.js
+//
+// Array methods permitidos: map, filter, find, push (só esses).
+// Também permitido: if/else, ternário, operadores (+ - * / && || !),
+// template strings, funções, .length, toFixed, toLowerCase,
+// e spread de OBJETO ({ ...obj }).
+// Proibido: forEach, reduce, some, includes, sort, Math.max, for/while.
+// Não altere os arrays originais, a menos que o enunciado peça push.
+// ============================================================
+
+const clientes = [
+  {
+    id: 1,
+    nome: "Ana",
+    ativo: true,
+    endereco: { cidade: "Fortaleza", uf: "CE" },
+    compras: [
+      { produto: "Notebook", valor: 3000, quantidade: 1 },
+      { produto: "Mouse", valor: 50, quantidade: 2 },
+    ],
+  },
+  {
+    id: 2,
+    nome: "Carlos",
+    ativo: false,
+    endereco: { cidade: "São Paulo", uf: "SP" },
+    compras: [{ produto: "Teclado", valor: 150, quantidade: 1 }],
+  },
+  {
+    id: 3,
+    nome: "João",
+    ativo: true,
+    endereco: { cidade: "Recife", uf: "PE" },
+    compras: [],
+  },
+  {
+    id: 4,
+    nome: "Marina",
+    ativo: true,
+    endereco: { cidade: "Fortaleza", uf: "CE" },
+    compras: [
+      { produto: "Monitor", valor: 900, quantidade: 2 },
+      { produto: "Cabo HDMI", valor: 30, quantidade: 3 },
+      { produto: "Mouse", valor: 50, quantidade: 1 },
+    ],
+  },
+];
+
+const turmas = [
+  {
+    nome: "Turma A",
+    alunos: [
+      { nome: "Lucas", notas: [7, 8, 6] },
+      { nome: "Carla", notas: [9, 10, 9] },
+      { nome: "Pedro", notas: [4, 5, 3] },
+    ],
+  },
+  {
+    nome: "Turma B",
+    alunos: [
+      { nome: "Ana", notas: [8, 7, 9] },
+      { nome: "Marcos", notas: [6, 5, 7] },
+    ],
+  },
+  { nome: "Turma C", alunos: [] },
+];
+
+const estoque = [
+  { sku: "A1", nome: "Camisa", preco: 80, qtd: 10, tags: ["roupa", "verao"] },
+  { sku: "B2", nome: "Jaqueta", preco: 300, qtd: 0, tags: ["roupa", "inverno"] },
+  { sku: "C3", nome: "Tenis", preco: 250, qtd: 4, tags: ["calcado", "esporte"] },
+  { sku: "D4", nome: "Bone", preco: 60, qtd: 25, tags: ["acessorio", "verao"] },
+  { sku: "E5", nome: "Meia", preco: 20, qtd: 100, tags: ["roupa", "esporte"] },
+];
+
+const tarefas = [
+  { id: 1, titulo: "Estudar map", prioridade: 2, concluida: true, responsavel: "Ana" },
+  { id: 2, titulo: "Estudar filter", prioridade: 1, concluida: false, responsavel: "Carlos" },
+  { id: 3, titulo: "Refatorar API", prioridade: 3, concluida: false, responsavel: "Ana" },
+  { id: 4, titulo: "Revisar PR", prioridade: 2, concluida: false, responsavel: "João" },
+  { id: 5, titulo: "Deploy", prioridade: 3, concluida: true, responsavel: "Carlos" },
+];
+
+// ------------------------------------------------------------
+// NÍVEL MÉDIO
+// ------------------------------------------------------------
+
+// 1. Retorne os nomes dos clientes ativos que moram no estado "CE".
+
+
+// 2. Crie um array com { nome, cidade } de todos os clientes,
+//    achatando o objeto endereco.
+
+
+// 3. Retorne um array com o valor total (valor * quantidade) de CADA
+//    compra da cliente Ana. Esperado: [3000, 100]
+//    Dica: find para achar a Ana, map nas compras dela.
+
+
+// 4. Retorne os clientes que compraram pelo menos um "Mouse".
+//    Dica: filter por cliente, e find dentro das compras.
+
+
+// 5. Retorne os itens do estoque com qtd > 0 que tenham a tag "verao".
+//    Dica: find dentro de tags.
+
+
+// 6. Crie um novo array de estoque com:
+//    - "precoVenda" = preço + 20%
+//    - "status": "esgotado" se qtd === 0, "baixo" se qtd < 5, senão "ok"
+
+
+// ------------------------------------------------------------
+// NÍVEL MÉDIO-DIFÍCIL
+// ------------------------------------------------------------
+
+// 7. Para cada cliente, crie { nome, temCompraCara }, onde temCompraCara
+//    é true se ele tem alguma compra com valor * quantidade >= 1000.
+//    Dica: find dentro de compras, e compare o resultado com undefined.
+
+
+// 8. Para cada turma, crie { turma, emRecuperacao }, onde emRecuperacao é
+//    um array com os NOMES dos alunos que têm alguma nota menor que 6.
+//    Turma sem alunos deve retornar emRecuperacao: [].
+
+
+// 9. Crie um array plano com TODAS as compras de todos os clientes, no
+//    formato { cliente: "Ana", ativo: true, produto: "Mouse", total: 100 }.
+//    Dica: crie um array vazio, percorra com map e use push dentro do callback.
+
+
+// 10. Usando o array do exercício 9, retorne apenas as compras de clientes
+//     ativos com total >= 100.
+
+
+// 11. Encontre a primeira tarefa NÃO concluída com prioridade 3.
+
+
+// 12. Encontre a tarefa NÃO concluída de MAIOR prioridade, sem usar Math.max.
+//     Dica: filtre as não concluídas e use find para achar a tarefa
+//     para a qual NÃO existe outra com prioridade maior.
+
+
+// ------------------------------------------------------------
+// NÍVEL DIFÍCIL
+// ------------------------------------------------------------
+
+// 13. Agrupe as tarefas por responsável, no formato:
+//     [{ responsavel: "Ana", tarefas: [t1, t3] }, { responsavel: "Carlos", ... }, ...]
+//     Dica: para cada tarefa, use find para ver se o grupo já existe;
+//     se não existir, faça push de um novo grupo; depois faça push da
+//     tarefa em grupo.tarefas.
+
+
+// 14. Crie uma função "adicionarCompra(clienteId, compra)" que:
+//     - procura o cliente com find;
+//     - se não achar, retorna "Cliente não encontrado";
+//     - se o cliente estiver inativo, retorna "Cliente inativo";
+//     - senão, faz push da compra em cliente.compras e retorna
+//       a nova quantidade de compras do cliente.
+//     Teste com os ids 1, 2 e 99.
+
+
+// 15. Crie uma função "removerSemEstoque(lista)" que retorna um NOVO array
+//     sem os itens com qtd === 0, sem alterar o original.
+//     Depois confirme com console.log que estoque.length não mudou.
+
+
+// 16. Crie uma função "reajustar(lista, percentual, filtroFn)" que aplica
+//     o reajuste no preço apenas dos itens que passam em filtroFn e retorna
+//     uma nova lista (itens que não passam ficam iguais).
+//     Teste: reajustar(estoque, 10, (i) => i.tags.find((t) => t === "esporte"))
+
+
+// 17. Para cada turma, retorne { turma, melhorAluno }, onde melhorAluno é
+//     o NOME do aluno com a maior PRIMEIRA nota (notas[0]).
+//     Turma sem alunos deve retornar melhorAluno: null.
+//     Dica: mesmo raciocínio do exercício 12.
+
+
+// 18. Crie um "relatorio" com um objeto por cliente ativo:
+//     { nome, qtdCompras, compraMaisCara }
+//     - qtdCompras: quantidade de compras (compras.length);
+//     - compraMaisCara: nome do produto com maior valor * quantidade
+//       (null se não tem compras).
+
+
+// 19. Crie uma função "buscar(lista, termo)" que retorna os itens do
+//     estoque cujo nome (ignorando maiúsculas/minúsculas) seja igual ao
+//     termo OU que tenham uma tag igual ao termo.
+//     Teste com "ESPORTE" e "camisa".
+
+
+// 20. Desafio final: monte um "carrinho" (array vazio) e um "recusados"
+//     (array vazio) a partir desta lista de pedidos:
+//     [{ sku: "A1", qtd: 2 }, { sku: "B2", qtd: 1 },
+//      { sku: "E5", qtd: 150 }, { sku: "C3", qtd: 1 }, { sku: "Z9", qtd: 1 }]
+//     Para cada pedido:
+//       - se o sku não existir no estoque (find), faça push em recusados
+//         { sku, motivo: "inexistente" };
+//       - se a qtd pedida for maior que a do estoque, push em recusados
+//         { sku, motivo: "sem estoque" };
+//       - senão, push em carrinho { nome, qtd, subtotal }.
+//     Ao final, exiba carrinho e recusados.
