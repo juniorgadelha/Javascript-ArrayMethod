@@ -66,19 +66,19 @@
 
 
 // 👉 Adicione mais 2 produtos ao carrinho
-// const carrinho = [
-//   { produto: "Camisa", preco: 50 }
-// ];
+const carrinho = [
+  { produto: "Camisa", preco: 50 }
+];
+// o array acima nao pertence a questao, somente pegue para se fosse juntar 2 arrays
+const produtos = [
+  { nome: "Notebook", preco: 3000 },
+  { nome: "Mouse", preco: 50 }
+];
+//***resolvido para se fosse juntar um arrray no outro
 
-// const produtos = [
-//   { nome: "Notebook", preco: 3000 },
-//   { nome: "Mouse", preco: 50 }
-// ];
-//***fazer depis com MAP
-// carrinho.map((carrinhoN)=>{
-//     let obj
-//     carrinho.push()
-// })
+carrinho.push(...produtos.map((item)=> item))
+
+
 //***
 // let produto1 = produtos[0]
 // carrinho.push(produto1)
@@ -86,7 +86,7 @@
 // let produto2 = produtos[1]
 // carrinho.push(produto2)
 //
-// console.log(carrinho);
+console.log(carrinho);
 
 
 // 👉 Aplique 10% de desconto em todos os produtos
@@ -101,17 +101,39 @@
 // )
 // console.log(produtos);
 
+
 // 👉 Retorne um array somente com os totais dos pedidos pagos
-const pedidos = [
-  { id: 1, total: 100, pago: true },
-  { id: 2, total: 200, pago: false },
-  { id: 3, total: 150, pago: true }
-];
+// const pedidos = [
+//   { id: 1, total: 100, pago: true },
+//   { id: 2, total: 200, pago: false },
+//   { id: 3, total: 150, pago: true }
+// ];
+//
+// let pedidosPagos = []
+// let soma = 0
+//
+// pedidos.map((pedido)=> {
+//     if (pedido.pago) {
+//         soma = soma + pedido.total
+//     }
+// })
+//
+// console.log(`Total da soma é ${soma}`);
 
-let pedidosPagos = []
 
-pedidos.map((pedido)=> {
-    if (pedidos.pago) {
-        
-    }
-})
+// 👉 Verifique se existe um usuário com email "teste@email.com"
+// const usuarios = [
+//   { nome: "Ana", email: "ana@email.com" },
+//   { nome: "Carlos", email: "carlos@email.com" }
+// ];
+//
+// const usuario = usuarios.find((usuario)=> usuario.email == "carlos@email.com")
+//
+// if (usuario === undefined) {
+//     console.log(`Email não existe`);
+//    
+// } else {
+//     console.log(`Email ${usuario.email} existe`);
+// }
+
+
